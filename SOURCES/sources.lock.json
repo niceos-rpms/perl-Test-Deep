@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "Test-Deep-1.204.tar.gz",
+      "gost12": "488e7840def170839fdc2d05f5ce3b0b253ed9e4fb85663eb326115788a01616",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "Test-Deep-1.204.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/authors/id/R/RJ/RJBS/Test-Deep-1.204.tar.gz",
+      "sha256": "b6591f6ccdd853c7efc9ff3c5756370403211cffe46047f082b1cd1611a84e5f",
+      "size": 70066,
+      "token": "https://cpan.metacpan.org/authors/id/R/RJ/RJBS/Test-Deep-1.204.tar.gz",
+      "wanted": "Test-Deep-1.204.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-Test-Deep",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.204-1",
+    "name": "perl-Test-Deep",
+    "release": "1",
+    "version": "1.204"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-Test-Deep.spec",
+    "gost12": "7a5e4383c61e3059466f5e0f09b612cb507fa065187f2bab1b0a88dabeeca548",
+    "preprocessed_sha256": "3d207dbcd6519efc00570beac9ed228e12e326c27ef0a7dba75b19f33d616e1d",
+    "sha256": "639e93ce45bd73cbfb9ce9dec57c96eaa1c975bdd80e5e60efc0d6bd63c7dd57"
+  }
+}

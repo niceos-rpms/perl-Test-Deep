@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/pod/Test::Deep"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Test-Deep",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Test-Deep"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.204-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "639e93ce45bd73cbfb9ce9dec57c96eaa1c975bdd80e5e60efc0d6bd63c7dd57"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "a9a203e5e2696062588a01cc34b5368d0311ec7eb52caaa79e4efe73215aa0b0"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Test-Deep@1.204-1",
+      "type": "library",
+      "version": "1.204-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b6591f6ccdd853c7efc9ff3c5756370403211cffe46047f082b1cd1611a84e5f"
+        }
+      ],
+      "name": "Test-Deep-1.204.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/R/RJ/RJBS/Test-Deep-1.204.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Test-Deep-1.204.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/pod/Test::Deep"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Test-Deep",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Test-Deep"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.204-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "639e93ce45bd73cbfb9ce9dec57c96eaa1c975bdd80e5e60efc0d6bd63c7dd57"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "a9a203e5e2696062588a01cc34b5368d0311ec7eb52caaa79e4efe73215aa0b0"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Test-Deep@1.204-1",
+      "type": "library",
+      "version": "1.204-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

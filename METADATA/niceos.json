@@ -1,0 +1,99 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-test-deep:perl-test-deep:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "perl",
+      "perl(ExtUtils::MakeMaker)"
+    ],
+    "Requires": [
+      "perl"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-Test-Deep@1.204-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "a9a203e5e2696062588a01cc34b5368d0311ec7eb52caaa79e4efe73215aa0b0",
+  "metadata_format": 2,
+  "package_dir": "perl-Test-Deep",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-Test-Deep.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "Test-Deep-1.204.tar.gz",
+        "gost12": "488e7840def170839fdc2d05f5ce3b0b253ed9e4fb85663eb326115788a01616",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "Test-Deep-1.204.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/R/RJ/RJBS/Test-Deep-1.204.tar.gz",
+        "sha256": "b6591f6ccdd853c7efc9ff3c5756370403211cffe46047f082b1cd1611a84e5f",
+        "size": 70066,
+        "token": "https://cpan.metacpan.org/authors/id/R/RJ/RJBS/Test-Deep-1.204.tar.gz",
+        "wanted": "Test-Deep-1.204.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.204-1",
+    "gost12": "7a5e4383c61e3059466f5e0f09b612cb507fa065187f2bab1b0a88dabeeca548",
+    "license": "Artistic-1.0-Perl",
+    "name_tag": "perl-Test-Deep",
+    "preprocessed_sha256": "3d207dbcd6519efc00570beac9ed228e12e326c27ef0a7dba75b19f33d616e1d",
+    "release": "1",
+    "sha256": "639e93ce45bd73cbfb9ce9dec57c96eaa1c975bdd80e5e60efc0d6bd63c7dd57",
+    "summary": "Perl module for deep comparisons in tests",
+    "url": "https://metacpan.org/pod/Test::Deep",
+    "version": "1.204"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}
